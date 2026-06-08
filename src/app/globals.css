@@ -1,0 +1,122 @@
+@import "tailwindcss";
+
+/* ── NicaPack Design Tokens ─────────────────────────────────── */
+@theme inline {
+  /* Brand palette */
+  --color-atomic_tangerine:           #ff6b35;
+  --color-atomic_tangerine-100:       #3d1000;
+  --color-atomic_tangerine-200:       #7a2100;
+  --color-atomic_tangerine-300:       #b83100;
+  --color-atomic_tangerine-400:       #f54100;
+  --color-atomic_tangerine-500:       #ff6b35;
+  --color-atomic_tangerine-600:       #ff875c;
+  --color-atomic_tangerine-700:       #ffa585;
+  --color-atomic_tangerine-800:       #ffc3ad;
+  --color-atomic_tangerine-900:       #ffe1d6;
+
+  --color-peach_glow:                 #f7c59f;
+  --color-peach_glow-100:             #4b2406;
+  --color-peach_glow-200:             #97480c;
+  --color-peach_glow-300:             #e26d12;
+  --color-peach_glow-400:             #f19955;
+  --color-peach_glow-500:             #f7c59f;
+  --color-peach_glow-600:             #f9d2b4;
+  --color-peach_glow-700:             #faddc6;
+  --color-peach_glow-800:             #fce8d9;
+  --color-peach_glow-900:             #fdf4ec;
+
+  --color-beige:                      #efefd0;
+  --color-beige-100:                  #434317;
+  --color-beige-200:                  #86862e;
+  --color-beige-300:                  #c2c24c;
+  --color-beige-400:                  #d9d98f;
+  --color-beige-500:                  #efefd0;
+  --color-beige-600:                  #f3f3db;
+  --color-beige-700:                  #f6f6e4;
+  --color-beige-800:                  #f9f9ed;
+  --color-beige-900:                  #fcfcf6;
+
+  --color-steel_azure:                #004e89;
+  --color-steel_azure-100:            #00101c;
+  --color-steel_azure-200:            #001f37;
+  --color-steel_azure-300:            #002f53;
+  --color-steel_azure-400:            #003e6e;
+  --color-steel_azure-500:            #004e89;
+  --color-steel_azure-600:            #0078d4;
+  --color-steel_azure-700:            #209eff;
+  --color-steel_azure-800:            #6abeff;
+  --color-steel_azure-900:            #b5dfff;
+
+  --color-baltic_blue:                #1a659e;
+  --color-baltic_blue-100:            #051420;
+  --color-baltic_blue-200:            #0a283f;
+  --color-baltic_blue-300:            #0f3c5f;
+  --color-baltic_blue-400:            #15507e;
+  --color-baltic_blue-500:            #1a659e;
+  --color-baltic_blue-600:            #2388d6;
+  --color-baltic_blue-700:            #57a6e4;
+  --color-baltic_blue-800:            #8fc4ed;
+  --color-baltic_blue-900:            #c7e1f6;
+
+  /* shadcn/ui CSS variable mappings */
+  --color-background:   #fcfcf6;
+  --color-foreground:   #1a1a2e;
+  --color-card:         #ffffff;
+  --color-card-foreground: #1a1a2e;
+  --color-popover:      #ffffff;
+  --color-popover-foreground: #1a1a2e;
+  --color-primary:      #ff6b35;
+  --color-primary-foreground: #ffffff;
+  --color-secondary:    #f7c59f;
+  --color-secondary-foreground: #3d1000;
+  --color-muted:        #f3f3db;
+  --color-muted-foreground: #86862e;
+  --color-accent:       #efefd0;
+  --color-accent-foreground: #434317;
+  --color-destructive:  #ef4444;
+  --color-destructive-foreground: #ffffff;
+  --color-border:       #e2e8f0;
+  --color-input:        #e2e8f0;
+  --color-ring:         #ff6b35;
+
+  --radius: 0.75rem;
+  --font-sans: var(--font-geist-sans), system-ui, sans-serif;
+}
+
+/* ── Base Styles ────────────────────────────────────────────── */
+* {
+  border-color: var(--color-border);
+}
+
+body {
+  background-color: var(--color-background);
+  color: var(--color-foreground);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* ── Utility overrides for shadcn/ui ──────────────────────────
+   shadcn v4 generates CSS var refs; map them here.            */
+:root {
+  --background: var(--color-background);
+  --foreground: var(--color-foreground);
+  --card: var(--color-card);
+  --card-foreground: var(--color-card-foreground);
+  --popover: var(--color-popover);
+  --popover-foreground: var(--color-popover-foreground);
+  --primary: var(--color-primary);
+  --primary-foreground: var(--color-primary-foreground);
+  --secondary: var(--color-secondary);
+  --secondary-foreground: var(--color-secondary-foreground);
+  --muted: var(--color-muted);
+  --muted-foreground: var(--color-muted-foreground);
+  --accent: var(--color-accent);
+  --accent-foreground: var(--color-accent-foreground);
+  --destructive: var(--color-destructive);
+  --destructive-foreground: var(--color-destructive-foreground);
+  --border: var(--color-border);
+  --input: var(--color-input);
+  --ring: var(--color-ring);
+  --radius: 0.75rem;
+}
